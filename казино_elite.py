@@ -14,7 +14,7 @@ from aiogram.types import InlineKeyboardButton, InlineKeyboardMarkup, LabeledPri
 #                     НАСТРОЙКИ
 # ================================================
 
-TOKEN = "8555366321:AAG2-E2zGVFfkoewJcCELc5ITcasxAvDn0E"
+TOKEN = "8674687974:AAFwDICxo3y4ckcE3XoI6kYPbQXcWyoCMsk"
 PROVIDER_TOKEN = ""   # Пусто для оплаты звёздами (XTR)
 ADMIN_ID = 8505294108
 
